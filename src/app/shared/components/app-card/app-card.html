@@ -13,17 +13,23 @@
     <app-read-more class="app-card-description" [text]="app.description" [lines]="3"></app-read-more>
 
     <div class="app-card-actions">
-        <a *ngIf="hasWebApp" class="app-card-btn app-card-btn-primary" [href]="app.url" target="_blank"
-            rel="noopener noreferrer">{{ i18n.t('apps.open') }}</a>
-        <span *ngIf="!hasWebApp" class="app-card-btn app-card-btn-disabled" [attr.title]="i18n.t('apps.soon')">{{ i18n.t('apps.open') }}</span>
+        <a *ngIf="app.windowsUrl" class="app-card-btn app-card-btn-primary" [href]="app.windowsUrl" target="_blank"
+            rel="noopener noreferrer">{{ i18n.t('apps.windows') }}</a>
 
-        <a *ngIf="hasApk" class="app-card-btn" [href]="app.apkUrl" target="_blank"
+        <a *ngIf="!app.desktopOnly && hasWebApp" class="app-card-btn app-card-btn-primary" [href]="app.url" target="_blank"
+            rel="noopener noreferrer">{{ i18n.t('apps.open') }}</a>
+        <span *ngIf="!app.desktopOnly && !hasWebApp" class="app-card-btn app-card-btn-disabled" [attr.title]="i18n.t('apps.soon')">{{ i18n.t('apps.open') }}</span>
+
+        <a *ngIf="!app.desktopOnly && hasApk" class="app-card-btn" [href]="app.apkUrl" target="_blank"
             rel="noopener noreferrer">{{ i18n.t('apps.apk') }}</a>
-        <span *ngIf="!hasApk" class="app-card-btn app-card-btn-disabled" [attr.title]="i18n.t('apps.soon')">{{ i18n.t('apps.apk') }}</span>
+        <span *ngIf="!app.desktopOnly && !hasApk" class="app-card-btn app-card-btn-disabled" [attr.title]="i18n.t('apps.soon')">{{ i18n.t('apps.apk') }}</span>
     </div>
 
     <a *ngIf="app.apkDirectUrl" class="app-card-link" [href]="app.apkDirectUrl"
         rel="noopener noreferrer">{{ i18n.t('apps.apkDirect') }}</a>
+
+    <a *ngIf="app.windowsDirectUrl" class="app-card-link" [href]="app.windowsDirectUrl"
+        rel="noopener noreferrer">{{ i18n.t('apps.windowsDirect') }}</a>
 
     <p class="app-card-ios" *ngIf="app.iosHint">{{ app.iosHint }}</p>
 </div>

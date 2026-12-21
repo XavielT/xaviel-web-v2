@@ -159,6 +159,18 @@ export class App implements OnDestroy {
   // Adding a future app is one entry in this array.
   private readonly appsBase: AppBase[] = [
     {
+      // Hub Tune: Windows desktop app (Tauri). Installer comes from the GitHub release; the asset keeps one
+      // stable name (hub-tune-setup.exe) so the direct link always serves the newest build.
+      icon: '/assets/apps-imgs/hub-tune.svg',
+      name: 'Hub Tune',
+      descKey: 'apps.hubtune',
+      badges: ['Rust', 'Tauri', 'Angular', 'Claude API'],
+      url: '',
+      apkUrl: '',
+      desktopOnly: true,
+      windowsUrl: '/downloads/hub-tune-setup.exe',
+    },
+    {
       icon: '/assets/apps-imgs/music-hub.webp',
       name: 'Music Hub',
       descKey: 'apps.musichub',

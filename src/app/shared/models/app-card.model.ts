@@ -9,6 +9,12 @@ export interface AppCard {
   apkUrl: string;
   /** Optional direct download of the .apk asset, shown as a small text link. */
   apkDirectUrl?: string;
+  /** Desktop-only apps: hides the web/APK buttons and shows the Windows ones. */
+  desktopOnly?: boolean;
+  /** Releases page of the Windows installer. */
+  windowsUrl?: string;
+  /** Direct download of the installer asset (stable file name on every release). */
+  windowsDirectUrl?: string;
   /** Shown under the buttons for iPhone users. */
   iosHint?: string;
 }
