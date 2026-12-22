@@ -31,5 +31,8 @@
     <a *ngIf="app.windowsDirectUrl" class="app-card-link" [href]="app.windowsDirectUrl"
         rel="noopener noreferrer">{{ i18n.t('apps.windowsDirect') }}</a>
 
+    <a *ngIf="app.siteUrl" class="app-card-link" [href]="app.siteUrl" target="_blank"
+        rel="noopener noreferrer">{{ i18n.t('apps.site') }}</a>
+
     <p class="app-card-ios" *ngIf="app.iosHint">{{ app.iosHint }}</p>
 </div>

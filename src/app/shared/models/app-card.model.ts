@@ -15,6 +15,8 @@ export interface AppCard {
   windowsUrl?: string;
   /** Direct download of the installer asset (stable file name on every release). */
   windowsDirectUrl?: string;
+  /** Dedicated marketing/info site for the app, shown as a small text link. */
+  siteUrl?: string;
   /** Shown under the buttons for iPhone users. */
   iosHint?: string;
 }

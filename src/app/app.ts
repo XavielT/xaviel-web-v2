@@ -169,6 +169,7 @@ export class App implements OnDestroy {
       apkUrl: '',
       desktopOnly: true,
       windowsUrl: '/downloads/hub-tune-setup.exe',
+      siteUrl: 'https://hub-tune.vercel.app',
     },
     {
       icon: '/assets/apps-imgs/music-hub.webp',
