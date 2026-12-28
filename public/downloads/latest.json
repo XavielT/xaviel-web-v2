@@ -1,10 +1,10 @@
 {
-    "version":  "0.19.0",
-    "notes":  "v0.19.0",
-    "pub_date":  "2026-12-26T14:51:16Z",
+    "version":  "0.20.0",
+    "notes":  "v0.20.0",
+    "pub_date":  "2026-12-28T14:41:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMXZKeXRwT3hVYzhwOUZIeEdqRHpJUjdOM3Z2cWIxc2laQ2JpTm5oNGNveWQ5NFczOXFWRE9WOXdwektmS0E1ZVdZQ0VWUG1vR1ZYdlVvK2YwU09FQlZpTEJXU3VkMFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk2Njc2CWZpbGU6SHViIFR1bmVfMC4xOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE5LjAKUmJVZ1cvTFlITkRvMUFYMlpaV0oxa1IySk11aktFUjdjSERXRi9zTmtXdHErOWZuak9GeVlrQUZVblYzUG9Rd3lndFNnT2YwNDN2S0Y3c2d4S0ZsQ3c9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMXZKeXRwT3hVYzB1OGJRVlFNRGpLMmZHNDRlYnZFdkhsOUJ5QnVoQ1JQMUt4UjB0aWp1c1JvYzkvR1RueWhybUhKczc4bnBlVDVZK3Jnb2lOczhvaXczaU1sWXo4T0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY4ODcyCWZpbGU6SHViIFR1bmVfMC4yMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIwLjAKQjZITndqc2syclNJYjJXSUJma1RYTG9SaWdnenlVM01EZERnenBWTHp6QUFpa2t2VlZxOERQdWpEa3NqcHE3Y1liZnF6TTJ5MTlrNTg5cGVUdTViQkE9PQo=",
                                              "url":  "https://hub-tune.vercel.app/downloads/hub-tune-setup.exe"
                                          }
                   }
